@@ -1,0 +1,28 @@
+# Visual Studio 用户/本地配置
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# 编译产物
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.tlog
+*.idb
+*.pch
+ipch/
+
+# 运行时生成的数据与日志
+*.db
+*.wal
+*.log

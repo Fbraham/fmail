@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="网络层">
+      <UniqueIdentifier>{a1c5f2d4-6b18-4e73-9d02-4f8c7e1b3a55}</UniqueIdentifier>
+      <Extensions>h;cpp</Extensions>
+    </Filter>
+    <Filter Include="头文件\step1">
+      <UniqueIdentifier>{01590c15-5db2-42f1-b0b1-42bf9c641be5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\step2">
+      <UniqueIdentifier>{502fc460-4054-42a0-9486-270fad6e554d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\step3">
+      <UniqueIdentifier>{dbc1fe93-eae1-470e-ac6b-cfd90c310834}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\step4">
+      <UniqueIdentifier>{03b14fa1-f6bb-44f3-ab84-fdd84bbe471a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\step5">
+      <UniqueIdentifier>{21d8db70-302b-45d9-a529-298e784ce677}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="win_header.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Arena.h">
+      <Filter>头文件\step1</Filter>
+    </ClInclude>
+    <ClInclude Include="FixedBuffer.h">
+      <Filter>头文件\step1</Filter>
+    </ClInclude>
+    <ClInclude Include="logger.h">
+      <Filter>头文件\step1</Filter>
+    </ClInclude>
+    <ClInclude Include="Object_pool.h">
+      <Filter>头文件\step1</Filter>
+    </ClInclude>
+    <ClInclude Include="Slice.h">
+      <Filter>头文件\step1</Filter>
+    </ClInclude>
+    <ClInclude Include="net_common.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="socket.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="event_loop.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="thread_loop.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="http_parser.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="http_server.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="router.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="timer.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="poller.h">
+      <Filter>头文件\step2</Filter>
+    </ClInclude>
+    <ClInclude Include="page.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="file_io.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="record.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="btree.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="wal.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="transaction.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="database.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="buffer_pool.h">
+      <Filter>头文件\step3</Filter>
+    </ClInclude>
+    <ClInclude Include="password_hash.h">
+      <Filter>头文件\step4</Filter>
+    </ClInclude>
+    <ClInclude Include="sanitizer.h">
+      <Filter>头文件\step4</Filter>
+    </ClInclude>
+    <ClInclude Include="rate_limiter.h">
+      <Filter>头文件\step4</Filter>
+    </ClInclude>
+    <ClInclude Include="session.h">
+      <Filter>头文件\step4</Filter>
+    </ClInclude>
+    <ClInclude Include="store.h">
+      <Filter>头文件\step5</Filter>
+    </ClInclude>
+    <ClInclude Include="app_context.h">
+      <Filter>头文件\step5</Filter>
+    </ClInclude>
+    <ClInclude Include="mail_app.h">
+      <Filter>头文件\step5</Filter>
+    </ClInclude>
+    <ClInclude Include="web_pages.h">
+      <Filter>头文件\step5</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
